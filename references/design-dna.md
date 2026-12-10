@@ -1,0 +1,4 @@
+# Design DNA — shared defaults
+These are starting preferences, not a mandatory brand. Prefer editorial hierarchy, generous breathing room, bold imagery and purposeful graphics. Avoid tiny decorative cards, generic icon mosaics and arbitrary gradients. Use one display face and one highly readable text face; check language coverage. Keep data honest and allow dense analytical layouts when needed. Use a restrained palette with high contrast. Choose photography for meaning, not decoration. Start from user references or brand rules over these defaults.
+
+Personal preferences may be saved only on request in `references/design-dna.local.md` (gitignored). Read that file if present. Record preference, example, scope and exception; distinguish one-off feedback from persistent preferences. Do not infer approval from silence. Do not share personal preference files publicly without consent.

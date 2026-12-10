@@ -1,0 +1,2 @@
+# Reference index
+Filter `index.json` by tags matching the brief. Shortlist 2–3 entries and inspect actual examples if available. Use reference principles (crop, scale, layout, type, rhythm), not wholesale copying. Public links are not permission to reuse images. If a URL is inaccessible, mark it and use another source. To add a reference, record id, title, URL, tags, what to borrow, rights, and optionally a slide/page number. Save private screenshots locally under `assets/references/`. A reference's presence is not proof its images were visually reviewed.

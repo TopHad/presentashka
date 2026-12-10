@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "note": "All companions optional to base skill; install only for needed features. This is a local manifest, not a built-in dependency mechanism.",
+  "skills": [
+    {
+      "name": "frontend-slides",
+      "repository": "zarazhangrui/frontend-slides",
+      "selector": "frontend-slides",
+      "role": "HTML decks"
+    },
+    {
+      "name": "mck-ppt-design",
+      "repository": "MarvinSheng/mck-ppt-design-skill",
+      "selector": "mck-ppt-design",
+      "role": "analytical PPTX"
+    },
+    {
+      "name": "huashu-design",
+      "repository": "alchaincyf/huashu-design",
+      "selector": "huashu-design",
+      "role": "design direction"
+    },
+    {
+      "name": "infographic-creator",
+      "repository": "antvis/Infographic",
+      "selector": "infographic-creator",
+      "role": "diagrams"
+    },
+    {
+      "name": "pptx",
+      "repository": "anthropics/skills",
+      "selector": "pptx",
+      "role": "native PPTX"
+    },
+    {
+      "name": "find-skills",
+      "repository": "vercel-labs/skills",
+      "selector": "find-skills",
+      "role": "discovery"
+    }
+  ]
+}

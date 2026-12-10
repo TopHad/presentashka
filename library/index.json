@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "note": "Candidate reference links; inspect actual visuals at use time. No third-party images or licenses are bundled. Public page descriptions were checked for the image-led entries; image assets were not downloaded.",
+  "entries": [
+    {
+      "id": "studio-freight",
+      "title": "Studio Freight capabilities deck",
+      "url": "https://pano.vasa.works/item/slide-decks/capabilities-deck-from-studio",
+      "tags": [
+        "image-led",
+        "creative",
+        "editorial"
+      ],
+      "borrow": "Large case-study imagery, stark typography and visual rhythm",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "kurppa-hosk",
+      "title": "Kurppa Hosk capabilities deck",
+      "url": "https://pano.vasa.works/item/slide-decks/kurppa-hosk-capabilities-deck",
+      "tags": [
+        "image-led",
+        "editorial",
+        "brand"
+      ],
+      "borrow": "Swiss typography and dominant photography",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "pixel",
+      "title": "Pixel Presentation portfolio",
+      "url": "https://www.pixelpresentation.com/work",
+      "tags": [
+        "image-led",
+        "product",
+        "creative"
+      ],
+      "borrow": "Nike footwear project: product visuals and 3D storytelling; Shebara resort: atmospheric imagery",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "brightcarbon",
+      "title": "BrightCarbon portfolio",
+      "url": "https://www.brightcarbon.com/",
+      "tags": [
+        "image-led",
+        "corporate"
+      ],
+      "borrow": "Johnson & Johnson example: cut-out and full-bleed photography",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "stinson",
+      "title": "Stinson Design portfolio",
+      "url": "https://www.stinsondesign.com/portfolio",
+      "tags": [
+        "image-led",
+        "product",
+        "brand"
+      ],
+      "borrow": "SWOX brand photography; Baycrest photo-led layouts",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "slide-darling",
+      "title": "Slide Darling portfolio",
+      "url": "https://www.slidedarling.com/portfolio/",
+      "tags": [
+        "image-led",
+        "creative",
+        "keynote"
+      ],
+      "borrow": "Event visuals and product photography",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "deck-gallery",
+      "title": "Deck.Gallery brand guidelines",
+      "url": "https://www.deck.gallery/category/guideline/",
+      "tags": [
+        "brand",
+        "creative",
+        "editorial"
+      ],
+      "borrow": "Browse agency capabilities, identity and marketing decks",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "slidebrary",
+      "title": "Slidebrary",
+      "url": "https://slidebrary.cc/",
+      "tags": [
+        "editorial",
+        "analytics",
+        "brand"
+      ],
+      "borrow": "Corporate and report slide references",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "designer-deck",
+      "title": "SlideDeck Co Designer Deck preview",
+      "url": "https://slidedeck.co/designer/",
+      "tags": [
+        "image-led",
+        "editorial",
+        "product"
+      ],
+      "borrow": "Full-slide photos and oversized type; commercial template, preview only",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "beautiful-html",
+      "title": "Beautiful HTML Templates",
+      "url": "https://github.com/zarazhangrui/beautiful-html-templates",
+      "tags": [
+        "creative",
+        "editorial",
+        "experimental"
+      ],
+      "borrow": "Check embedded Frontend Slides pack first",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "huashu",
+      "title": "Huashu Design",
+      "url": "https://github.com/alchaincyf/huashu-design",
+      "tags": [
+        "creative",
+        "experimental",
+        "product"
+      ],
+      "borrow": "Inspect installed style specimens",
+      "rights": "reference-only; verify reuse rights"
+    },
+    {
+      "id": "antv",
+      "title": "AntV Infographic",
+      "url": "https://infographic.antv.vision/",
+      "tags": [
+        "analytics",
+        "diagram"
+      ],
+      "borrow": "Diagram and infographic patterns; verify rendering support",
+      "rights": "reference-only; verify reuse rights"
+    }
+  ]
+}
