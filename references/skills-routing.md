@@ -1,6 +1,6 @@
 # Routing and local dependencies
 
-This is an instruction-based dispatcher, not an automatic plugin loader. Use the runtime's skill mechanism if supported; otherwise read the installed SKILL.md directly and follow its relevant instructions. The user's confirmed global paths are below. Expand `~` to the user's home directory; on other systems discover the actual paths. Never assume the tools are installed just because this file lists them.
+This is an instruction-based dispatcher, not an automatic plugin loader. Use the runtime's skill mechanism if supported; otherwise read the installed SKILL.md directly and follow its relevant instructions. Typical Codex global paths are below. Expand `~` to the user's home directory; on other systems discover the actual paths. Never assume the tools are installed just because this file lists them.
 
 | Installed skill | Local entry | Main role |
 |---|---|---|

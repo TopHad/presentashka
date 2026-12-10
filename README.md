@@ -55,7 +55,7 @@ bash ~/.agents/skills/presentashka/scripts/check-dependencies.sh
 bash ~/.agents/skills/presentashka/scripts/setup.sh
 ```
 
-The second command asks before each install; skip anything you do not need. It requires Node/npm/npx only if you choose to install a companion. Generator-specific packages may be needed for a chosen workflow. Nothing is downloaded automatically when the skill runs.
+The second command only prints optional installation commands; it does not execute them. Review the upstream code, license and dependencies before choosing to run any printed command. Node/npm/npx are needed for that installation method, not for reading the base skill. Generator-specific packages may be needed for a chosen workflow. Nothing is installed automatically by Presentashka. See [Security](SECURITY.md).
 
 ## Slide quality and Google Slides
 
@@ -71,11 +71,11 @@ If there is no renderer, the agent still creates the requested artifact if a sui
 | Pro | Default; curated references and visual review when available |
 | Studio | Multiple directions, image-led art direction and iterative review |
 
-Start with [the reference catalog](library/index.json), [image-led layouts](references/image-led.md) and [layout recipes](references/slide-patterns.md). Add your own authorized assets locally; private references and preference files are excluded by `.gitignore` when using the documented folders. Never commit secrets or confidential materials.
+Start with [the reference catalog](library/index.json), [image-led layouts](references/image-led.md) and [layout recipes](references/slide-patterns.md). Add your own authorized assets locally; the documented private folders and local preference files are ignored by `.gitignore`. This does not protect already tracked or force-added files. Inspect staged changes before publishing; never commit secrets or confidential materials.
 
 ## Validation and status
 
-The optional structural checker can be run with `python3 scripts/validate-slides.py deck.pptx` from the repository directory. It checks ZIP/XML integrity and simple shape bounds, not typography, full OOXML compliance, or actual visual appearance. See [benchmark briefs](benchmarks/README.md) for end-to-end evaluation. No universal generator compatibility or quality score is claimed.
+The optional structural checker can be run with `python3 scripts/validate-slides.py deck.pptx` from the repository directory. It checks ZIP/XML integrity and simple shape bounds, not typography, full OOXML compliance, or actual visual appearance. See [benchmark briefs](benchmarks/README.md) for end-to-end evaluation. Run the standard-library smoke tests with `python3 -m unittest discover -s tests -p '*test.py'`. No universal generator compatibility or quality score is claimed.
 
 ## License
 
